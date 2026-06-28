@@ -1,0 +1,3 @@
+[INFO] 2025-01-10 User logged in
+[WARNING] 2025-01-11 Password attempt failed
+[ERROR] 2025-01-12 Failed to connect to database

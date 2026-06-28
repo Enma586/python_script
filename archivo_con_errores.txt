@@ -1,0 +1,5 @@
+[INFO] 2025-13-01 User logged in
+[ERROR] 2025-01-32 Failed to connect
+[WARNING] Invalid password attempt
+[INFO] 
+2025-01-10 Missing severity
